@@ -1,6 +1,6 @@
 # Hazardous asteroid prediction
 
-A 2021 classification exercise on NASA's asteroid dataset: predict whether an asteroid is
+A 2021 classification exercise on an asteroid dataset: predict whether an asteroid is
 potentially hazardous (PHA) from its orbital and physical parameters.
 
 - `Hazardous_Asteroid_Prediction.ipynb` compares XGBoost, random forest, SVC and k-nearest
