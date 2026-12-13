@@ -7,13 +7,14 @@ potentially hazardous (PHA) from its orbital and physical parameters.
   neighbours, then looks at XGBoost feature importance and SHAP values.
 - `astrodataset.ipynb` is a logistic-regression version with scaling and class balancing.
 
-All models score close to 100% on the test set. That is expected rather than impressive: a PHA
-is defined by two of the input features (minimum orbit intersection distance, `moid`, and
-absolute magnitude, `H`), so the models mostly relearn the definition. The notebook discusses
-this under "Why so great?". The parallel-coordinates cell near the end fails because it uses
-columns dropped earlier.
+The models score close to 100% on the test set. That is less impressive than it looks: a PHA
+is defined by its minimum orbit intersection distance (`moid`) and absolute magnitude (`H`),
+as the notebook explains under "Why so great?". The main notebook drops those two columns, but
+the orbital elements it keeps (such as perihelion distance `q` and eccentricity `e`) carry much
+of the same information, and `astrodataset.ipynb` keeps them. The parallel-coordinates cell near
+the end of the main notebook fails because it asks for `moid` and `H` after they were dropped.
 
-The dataset is not included; the notebooks expect the Kaggle "NASA: Asteroids Classification"
-CSV.
+The data is not included; the notebooks read a local `dataset.csv` of asteroids and their
+orbital parameters.
 
 This repository is archived and no longer maintained.
